@@ -1,0 +1,19 @@
+{
+  "name": "farmacia-estoque",
+  "version": "1.0.0",
+  "description": "Pharmacy stock by batch and expiry date (FEFO), with an append-only movement ledger",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test \"dist/test/**/*.test.js\"",
+    "demo": "tsc && node dist/src/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "~5.9.3"
+  }
+}
